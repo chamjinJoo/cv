@@ -1,0 +1,140 @@
+\documentclass[10pt,a4paper]{article}
+
+% ---------- Page layout ----------
+\usepackage[margin=0.8in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\urlstyle{same}
+
+% ---------- Section formatting ----------
+\titleformat{\section}
+  {\large\bfseries}
+  {}{0pt}{}
+  [\titlerule]
+
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+% ---------- Reusable CV commands ----------
+\newcommand{\cvsection}[1]{\section*{#1}}
+
+\newcommand{\cventry}[2]{%
+  \noindent\textbf{#1}\hfill\textit{#2}\par
+}
+
+\newcommand{\entrysep}{\vspace{5pt}}
+
+\newcommand{\advisor}[1]{%
+  Advisor: \textit{Prof. #1}
+}
+
+\newcommand{\contactsep}{\enspace\textbar\enspace}
+
+\newcommand{\skill}[2]{%
+  \textbf{#1:} #2\par
+}
+
+% ==================================================
+\begin{document}
+
+% ---------- Contact information ----------
+\begin{center}
+  {\LARGE\bfseries Chamjin Joo}\par\vspace{16pt}
+  Master's Student in KAIST AI, Daejeon, Republic of Korea\par\vspace{4pt}
+  \href{mailto:chamjin.joo@kaist.ac.kr}{chamjin.joo@kaist.ac.kr}
+  \contactsep
+  \href{https://chamjinjoo.github.io/}{Website}
+  \contactsep
+  \href{https://github.com/chamjinJoo}{GitHub}
+  \contactsep
+  \href{https://www.linkedin.com/in/chamjinjoo}{LinkedIn}
+\end{center}
+\vspace{8pt}
+% ---------- Education ----------
+\cvsection{Education}
+
+\cventry{Ph.D. in Electrical Engineering (Incoming)}
+{Starting Feb. 2027}
+KAIST, School of Electrical Engineering\\
+Autonomous Control for Stochastic Systems (ACSS) Lab\\
+\advisor{SooJean Han}
+
+\entrysep
+
+\cventry{M.S. in Artificial Intelligence}
+{Feb. 2025 -- Feb. 2027}
+KAIST, Kim Jaechul Graduate School of AI\\
+Brain x Machine Intelligence Lab\\
+\advisor{Sang Wan Lee}
+
+\entrysep
+
+\cventry{B.S. in Electrical Engineering}
+{Feb. 2019 -- Feb. 2025}
+KAIST, School of Electrical Engineering\\
+Minor in Bio and Brain Engineering
+
+% ---------- Research interests ----------
+\cvsection{Research Interests}
+
+Reinforcement Learning\\
+Stochastic Control\\
+Optimization under Uncertainty\\
+Safe and Robust Decision-Making\\
+Multi-Agent Systems
+
+% ---------- Publications ----------
+\cvsection{Publications}
+
+\textbf{
+  \href{https://openreview.net/forum?id=FOmIe6PtvT}
+  {Rethinking Credit Assignment in Cooperative MARL via Interventional Reward Response}
+}\\
+\textbf{Chamjin Joo}, Myoung Hoon Ha, and Sang Wan Lee\textsuperscript{\dag}\\
+\textit{Advances in Neural Information Processing Systems (NeurIPS)}, 2026.
+
+% ---------- Research experience ----------
+\cvsection{Research Experience}
+
+\cventry{Graduate Researcher}
+{Feb. 2025 -- Present}
+KAIST, Brain x Machine Intelligence Lab\\
+\advisor{Sang Wan Lee}\\
+Formulated the credit assignment problem in cooperative multi-agent reinforcement learning from a causal inference perspective and proposed a novel MARL framework based on proximal causal inference.
+
+\entrysep
+
+\cventry{Undergraduate Researcher}
+{Feb. 2024 -- Aug. 2024}
+KAIST, Brain x Machine Intelligence Lab\\
+\advisor{Sang Wan Lee}\\
+Investigated hippocampus-inspired reinforcement learning models
+based on successor representations.
+
+\entrysep
+
+\cventry{Undergraduate Researcher}
+{Jun. 2023 -- Dec. 2023}
+KAIST, Neuro-Instrumentation \& Computational Analysis Lab\\
+\advisor{Young-Gyu Yoon}\\
+Investigated computer vision methods for calcium imaging data analysis.
+
+% ---------- Technical skills ----------
+\cvsection{Technical Skills}
+
+\skill{Programming Languages}{Python, MATLAB, C}
+\skill{Machine Learning Frameworks}{PyTorch, JAX}
+\skill{Development Tools}{Git, Linux}
+
+% ---------- Military service ----------
+\cvsection{Military Service}
+
+\cventry{Republic of Korea Army, Sergeant}
+{Jul. 2021 -- Jan. 2023}
+
+\end{document}
