@@ -6,6 +6,7 @@ on:
 
 permissions:
   contents: write
+  pages: write
 
 jobs:
   build_latex:
@@ -26,3 +27,9 @@ jobs:
           git add -f main.pdf
           git commit -m "Auto-update compiled CV PDF" || exit 0
           git push
+
+      # The bot's PDF commit does not automatically trigger a Pages build.
+      - name: Publish PDF to GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "/repos/${GITHUB_REPOSITORY}/pages/builds"
